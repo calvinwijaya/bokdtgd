@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BoK Visualizer KBK DTGD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Visualisasi Body of Knowledge</h1>
+        <h2>KBK Teknik Fotogrametri dan Penginderaan Jauh</h2>
+        <p>Departemen Teknik Geodesi, Fakultas Teknik, Universitas Gadjah Mada</p>
+    </header>
+
+    <main>
+        <div id="vis-container">
+            <svg id="vis-svg"></svg>
+            <div id="kbk-buttons">
+                <button data-sheet="TFPJ" data-title="KBK Teknik Fotogrametri dan Penginderaan Jauh">TFPJ</button>
+                <button data-sheet="KTG" data-title="KBK Kadaster dan Teknik Geoinformatika">KTG</button>
+                <button data-sheet="SH" data-title="KBK Survei Hidrografi">SH</button>
+                <button data-sheet="GGGF" data-title="KBK Geodesi Geometri dan Geodesi Fisis">GGGF</button>
+                <button data-sheet="SK" data-title="KBK Survei Keteknikan">SK</button>
+            </div>
+        </div>
+        <button id="backButton">Back to Overview</button>
+    </main>
+
+    <div id="loading">Loading Data...</div>
+
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
